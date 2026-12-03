@@ -76,11 +76,14 @@ Na **Entrega 1**, o cadastro e fechamento retroativo de *Issues* no mesmo dia ge
 
 ### 5.2. Correção Entrega 1
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Corre%C3%A7%C3%A3o%20Entrega%201&theme=light&panelId=panel-8" width="1000" height="650" frameborder="0"></iframe>
+--8<-- "docs/gestao/metricas/correcao-entrega-1/desempenho_issue.md"
 
 ### 5.3. Entrega 2
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Entrega%202&theme=light&panelId=panel-8" width="1000" height="550" frameborder="0"></iframe>
+--8<-- "docs/gestao/metricas/entrega-2/desempenho_issue.md"
+
+!!! info "Fonte dos dados"
+    Os gráficos e tabelas desta página são gerados automaticamente pelo script [`scripts/gestao/gerar_metricas_gestao.py`](https://github.com/FCTE-Qualidade-de-Software-1/2026-2_T02_CAROL_SHAW/blob/main/scripts/gestao/gerar_metricas_gestao.py), que consulta as Issues do repositório pela API do GitHub e aplica as mesmas regras de cálculo descritas acima. O workflow [Métricas de Gestão](https://github.com/FCTE-Qualidade-de-Software-1/2026-2_T02_CAROL_SHAW/actions/workflows/metricas-gestao.yml) atualiza os arquivos a cada alteração nas Issues e diariamente. Os dados brutos usados ficam versionados em [`docs/gestao/metricas/dados/issues.json`](https://github.com/FCTE-Qualidade-de-Software-1/2026-2_T02_CAROL_SHAW/blob/main/docs/gestao/metricas/dados/issues.json).
 
 ## Histórico de Versões
 
@@ -93,3 +96,4 @@ Na **Entrega 1**, o cadastro e fechamento retroativo de *Issues* no mesmo dia ge
 | 05 | Adição do conteúdo da Entrega 2 | [Vitor Bessa](https://github.com/bessazs) | 15/11/2026 | [Pedro Ramos](https://github.com/PedroRSR) | 24/11/2026 |
 | 06 | Revisão textual, consolidação do TMC da Correção E1 e Entrega 2 e reposicionamento da nota da Entrega 1 (#54) | [João Guilherme Capozzi](https://github.com/jonas3688) | 24/11/2026 | [Pedro Ramos](https://github.com/PedroRSR) | 24/11/2026 |
 | 07 | Substituição da tabela de contribuição por histórico de versões | [Pedro Ramos](https://github.com/PedroRSR) | 24/11/2026 | [Vitor Bessa](https://github.com/bessazs) | 24/11/2026 |
+| 08 | Substituição da tabela do Grafana pela tabela gerada a partir da API do GitHub | [Vitor Bessa](https://github.com/bessazs) | 03/12/2026 | - | - |

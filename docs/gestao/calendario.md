@@ -118,7 +118,7 @@ A milestone **Correção Entrega 1** foi instituída para executar o plano de me
 
 A milestone de correção foi aberta no dia 7 de Novembro de 2026 e foi **concluída com 100% do escopo (21/21 issues fechadas)**, organizada em 4 frentes de trabalho estruturantes:
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Corre%C3%A7%C3%A3o%20Entrega%201&theme=light&panelId=panel-10" width="600" height="350" frameborder="0"></iframe>
+--8<-- "docs/gestao/metricas/correcao-entrega-1/resumo.md"
 
 #### Detalhamento das Tarefas da Correção da Entrega 1
 
@@ -131,7 +131,7 @@ A milestone de correção foi aberta no dia 7 de Novembro de 2026 e foi **conclu
 
 **Cálculo da Taxa de Conclusão da Correção:**
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Corre%C3%A7%C3%A3o%20Entrega%201&theme=light&panelId=panel-12" width="450" height="200" frameborder="0"></iframe>
+--8<-- "docs/gestao/metricas/correcao-entrega-1/taxa_conclusao.md"
 
 *Cálculo feito apenas sobre as issues abertas e fechadas até o momento*
 
@@ -140,7 +140,9 @@ A milestone de correção foi aberta no dia 7 de Novembro de 2026 e foi **conclu
 Diferentemente da Entrega 1, o gráfico de *burndown* da fase de correção reflete uma taxa de consumo de escopo progressiva, à medida que os artefatos foram revisados, documentados e submetidos via Pull Request:
 
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Corre%C3%A7%C3%A3o%20Entrega%201&theme=light&panelId=panel-1" width="450" height="200" frameborder="0"></iframe>
+![Burndown da milestone Correção Entrega 1](metricas/correcao-entrega-1/burndown.png)
+
+*Burndown da milestone Correção Entrega 1 — gerado a partir das Issues do GitHub*
 
 </details>
 
@@ -164,7 +166,7 @@ A milestone **Entrega 2** foi instituída para conectar as especificações de q
 
 A milestone foi aberta no dia 15 de Novembro de 2026, com o escopo de 4 frentes de trabalho estruturantes. Até 24/11/2026, **29 das 30 issues cadastradas foram concluídas (96,7%)**, restando apenas a issue de fechamento (#54) para revisão final e publicação da release:
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794005518555&to=now&timezone=browser&var-sprint=Entrega%202&theme=light&panelId=panel-10" width="600" height="350" frameborder="0"></iframe>
+--8<-- "docs/gestao/metricas/entrega-2/resumo.md"
 
 #### Detalhamento das Tarefas da Entrega 2
 
@@ -177,7 +179,7 @@ A milestone foi aberta no dia 15 de Novembro de 2026, com o escopo de 4 frentes 
 
 **Cálculo da Taxa de Conclusão da Entrega 2:**
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794005518555&to=now&timezone=browser&var-sprint=Entrega%202&theme=light&panelId=panel-12" width="450" height="200" frameborder="0"></iframe>
+--8<-- "docs/gestao/metricas/entrega-2/taxa_conclusao.md"
 
 *Cálculo feito apenas sobre as issues abertas e fechadas até o momento*
 
@@ -185,9 +187,14 @@ A milestone foi aberta no dia 15 de Novembro de 2026, com o escopo de 4 frentes 
 
 O gráfico de *burndown* abaixo acompanha o consumo progressivo das 30 issues da **Entrega 2** (29 concluídas até 24/11/2026 — **96,7%** de conclusão), evidenciando o cumprimento contínuo das entregas de coleta, análise, resultados, protótipos e artigo ao longo do ciclo, restando apenas o encerramento da issue #54 e a publicação da release:
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794005518555&to=now&timezone=browser&var-sprint=Entrega%202&theme=light&panelId=panel-1" width="450" height="200" frameborder="0"></iframe>
+![Burndown da milestone Entrega 2](metricas/entrega-2/burndown.png)
+
+*Burndown da milestone Entrega 2 — gerado a partir das Issues do GitHub*
 
 </details>
+
+!!! info "Fonte dos dados"
+    Os gráficos e tabelas desta página são gerados automaticamente pelo script [`scripts/gestao/gerar_metricas_gestao.py`](https://github.com/FCTE-Qualidade-de-Software-1/2026-2_T02_CAROL_SHAW/blob/main/scripts/gestao/gerar_metricas_gestao.py), que consulta as Issues do repositório pela API do GitHub e aplica as mesmas regras de cálculo descritas acima. O workflow [Métricas de Gestão](https://github.com/FCTE-Qualidade-de-Software-1/2026-2_T02_CAROL_SHAW/actions/workflows/metricas-gestao.yml) atualiza os arquivos a cada alteração nas Issues e diariamente. Os dados brutos usados ficam versionados em [`docs/gestao/metricas/dados/issues.json`](https://github.com/FCTE-Qualidade-de-Software-1/2026-2_T02_CAROL_SHAW/blob/main/docs/gestao/metricas/dados/issues.json).
 
 ## Histórico de Versões
 
@@ -199,3 +206,4 @@ O gráfico de *burndown* abaixo acompanha o consumo progressivo das 30 issues da
 | 04 | Adição do conteúdo da Entrega 2 | [Vitor Bessa](https://github.com/bessazs) | 15/11/2026 | [Pedro Ramos](https://github.com/PedroRSR) | 24/11/2026 |
 | 05 | Revisão textual, atualização dos status das milestones e correção dos iframes da Entrega 2 para `to=now` (#54) | [João Guilherme Capozzi](https://github.com/jonas3688) | 24/11/2026 | [Pedro Ramos](https://github.com/PedroRSR) | 24/11/2026 |
 | 06 | Substituição da tabela de contribuição por histórico de versões | [Pedro Ramos](https://github.com/PedroRSR) | 24/11/2026 | [Vitor Bessa](https://github.com/bessazs) | 24/11/2026 |
+| 07 | Substituição dos painéis do Grafana por gráficos e tabelas gerados a partir da API do GitHub | [Vitor Bessa](https://github.com/bessazs) | 03/12/2026 | - | - |

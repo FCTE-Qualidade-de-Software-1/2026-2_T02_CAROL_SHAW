@@ -1,0 +1,1160 @@
+[
+  {
+    "numero": 3,
+    "titulo": "Definir requisitos da avaliação e modelo de qualidade (Fase 1)",
+    "estado": "CLOSED",
+    "criada_em": "2026-10-31T19:36:43Z",
+    "fechada_em": "2026-10-31T19:56:46Z",
+    "atualizada_em": "2026-11-07T22:36:46Z",
+    "responsaveis": [
+      "CristianoMoraiss",
+      "jonas3688"
+    ],
+    "labels": [],
+    "milestone": "Entrega 1",
+    "milestone_prazo": "2026-10-31T00:00:00Z",
+    "horas_estimadas": "0",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 4,
+    "titulo": "Especificação da Avaliação e Desdobramento GQM (Fase 2)",
+    "estado": "CLOSED",
+    "criada_em": "2026-10-31T19:37:35Z",
+    "fechada_em": "2026-10-31T20:00:06Z",
+    "atualizada_em": "2026-10-31T20:00:06Z",
+    "responsaveis": [
+      "rodrigogontijoo",
+      "JoaoGuilherme14"
+    ],
+    "labels": [],
+    "milestone": "Entrega 1",
+    "milestone_prazo": "2026-10-31T00:00:00Z",
+    "horas_estimadas": "0",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 5,
+    "titulo": "Organização do relatório em LaTeX e criação da GitPage",
+    "estado": "CLOSED",
+    "criada_em": "2026-10-31T19:38:40Z",
+    "fechada_em": "2026-10-31T20:02:32Z",
+    "atualizada_em": "2026-10-31T20:02:38Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [],
+    "milestone": "Entrega 1",
+    "milestone_prazo": "2026-10-31T00:00:00Z",
+    "horas_estimadas": "0",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 6,
+    "titulo": "Análise de requisitos, metodologia e revisão técnica global",
+    "estado": "CLOSED",
+    "criada_em": "2026-10-31T19:41:21Z",
+    "fechada_em": "2026-10-31T20:08:00Z",
+    "atualizada_em": "2026-10-31T20:08:00Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [],
+    "milestone": "Entrega 1",
+    "milestone_prazo": "2026-10-31T00:00:00Z",
+    "horas_estimadas": "0",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 7,
+    "titulo": "Refinamentos e correções do artigo",
+    "estado": "CLOSED",
+    "criada_em": "2026-10-31T19:45:43Z",
+    "fechada_em": "2026-11-04T11:22:00Z",
+    "atualizada_em": "2026-11-04T11:24:03Z",
+    "responsaveis": [
+      "rodrigogontijoo",
+      "Bessazs",
+      "PedroRSR",
+      "CristianoMoraiss",
+      "JoaoGuilherme14",
+      "jonas3688"
+    ],
+    "labels": [],
+    "milestone": "Entrega 1",
+    "milestone_prazo": "2026-10-31T00:00:00Z",
+    "horas_estimadas": "0",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 8,
+    "titulo": "Criar página de Visão Geral",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-08T15:27:57Z",
+    "fechada_em": "2026-11-08T20:59:06Z",
+    "atualizada_em": "2026-11-10T22:34:48Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "PSM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 9,
+    "titulo": "Criar página de Calendário e Progresso",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-08T15:37:15Z",
+    "fechada_em": "2026-11-09T04:53:19Z",
+    "atualizada_em": "2026-11-10T22:37:45Z",
+    "responsaveis": [
+      "JoaoGuilherme14"
+    ],
+    "labels": [
+      "PSM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1.5"
+  },
+  {
+    "numero": 10,
+    "titulo": "Criar página de Recursos e Custos",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-08T16:07:07Z",
+    "fechada_em": "2026-11-10T22:27:40Z",
+    "atualizada_em": "2026-11-10T22:41:30Z",
+    "responsaveis": [
+      "CristianoMoraiss"
+    ],
+    "labels": [
+      "PSM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "2"
+  },
+  {
+    "numero": 11,
+    "titulo": "Criar página de Desempenho do Processo",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-08T16:18:12Z",
+    "fechada_em": "2026-11-11T02:14:02Z",
+    "atualizada_em": "2026-11-11T02:14:02Z",
+    "responsaveis": [
+      "PedroRSR",
+      "CristianoMoraiss"
+    ],
+    "labels": [
+      "PSM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "2"
+  },
+  {
+    "numero": 12,
+    "titulo": "Criar página de Acompanhamento do Projeto",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-08T16:20:50Z",
+    "fechada_em": "2026-11-09T03:10:33Z",
+    "atualizada_em": "2026-11-10T22:38:03Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "PSM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 16,
+    "titulo": "Embasamento Teórico e Justificativa das Métricas GQM",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-10T18:16:11Z",
+    "fechada_em": "2026-11-14T04:04:57Z",
+    "atualizada_em": "2026-11-14T04:05:31Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "4"
+  },
+  {
+    "numero": 17,
+    "titulo": "Reestruturação e Alinhamento das Questões aos Objetivos",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-10T18:17:57Z",
+    "fechada_em": "2026-11-16T00:28:17Z",
+    "atualizada_em": "2026-11-16T00:28:17Z",
+    "responsaveis": [
+      "CristianoMoraiss"
+    ],
+    "labels": [
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1.5"
+  },
+  {
+    "numero": 18,
+    "titulo": "Padronização das Escalas de Medição e Formalização dos Métodos de Cálculo",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-10T18:21:24Z",
+    "fechada_em": "2026-11-18T15:22:14Z",
+    "atualizada_em": "2026-11-18T15:22:14Z",
+    "responsaveis": [
+      "rodrigogontijoo"
+    ],
+    "labels": [
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "2"
+  },
+  {
+    "numero": 19,
+    "titulo": "Definição de Limiares (*Thresholds*) e Ajuste de Rastreabilidade no Diagrama GQM",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-10T18:24:36Z",
+    "fechada_em": "2026-11-18T15:22:21Z",
+    "atualizada_em": "2026-11-18T15:22:21Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 20,
+    "titulo": "Alinhamento Estrutural e Coesão entre Fases 1 e 2 com Questões Norteadoras",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-10T18:27:20Z",
+    "fechada_em": "2026-11-12T23:14:12Z",
+    "atualizada_em": "2026-11-12T23:14:12Z",
+    "responsaveis": [
+      "JoaoGuilherme14"
+    ],
+    "labels": [
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 21,
+    "titulo": "Revisão da Seleção e Utilização dos Objetivos de Desenvolvimento Sustentável (ODS)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-10T18:28:58Z",
+    "fechada_em": "2026-11-15T16:57:39Z",
+    "atualizada_em": "2026-11-15T16:57:39Z",
+    "responsaveis": [
+      "rodrigogontijoo"
+    ],
+    "labels": [
+      "GQM",
+      "GIT PAGES"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "2"
+  },
+  {
+    "numero": 22,
+    "titulo": "Revisão Conceitual e Metodológica do Artigo",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-10T18:32:37Z",
+    "fechada_em": "2026-11-11T15:27:55Z",
+    "atualizada_em": "2026-11-11T15:27:56Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "ARTIGO",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 23,
+    "titulo": "Revisão Textual, Normatização em LaTeX e Rastreabilidade de Artefatos",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-10T18:33:37Z",
+    "fechada_em": "2026-11-12T23:00:21Z",
+    "atualizada_em": "2026-11-12T23:00:21Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "ARTIGO",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 25,
+    "titulo": "Revisão das páginas do PSM",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-10T22:51:24Z",
+    "fechada_em": "2026-11-11T15:13:22Z",
+    "atualizada_em": "2026-11-11T15:17:01Z",
+    "responsaveis": [
+      "PedroRSR",
+      "CristianoMoraiss"
+    ],
+    "labels": [
+      "PSM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "5"
+  },
+  {
+    "numero": 26,
+    "titulo": "​[Documentação/Infra] Modelagem do Banco de Dados e Configuração do Grafana",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-11T00:47:02Z",
+    "fechada_em": "2026-11-11T02:09:50Z",
+    "atualizada_em": "2026-11-11T02:09:50Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "PSM",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "5"
+  },
+  {
+    "numero": 34,
+    "titulo": "Sincronização das Fórmulas Matemáticas, Tolerância Geodésica e Rigor Métrico no Artigo LaTeX",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-12T14:53:52Z",
+    "fechada_em": "2026-11-22T17:11:14Z",
+    "atualizada_em": "2026-11-22T17:11:15Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "GQM",
+      "ARTIGO",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1.5"
+  },
+  {
+    "numero": 35,
+    "titulo": "Harmonização do Escopo de Qualidade, Limites do Produto e Normatização da Fase 1",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-12T14:59:08Z",
+    "fechada_em": "2026-11-14T21:30:24Z",
+    "atualizada_em": "2026-11-14T21:33:25Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1.5"
+  },
+  {
+    "numero": 36,
+    "titulo": "Definição das Decisões Apoiadas D1-D3, Ajuste de Limiares e Unificação Normativa na Fase 2",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-12T15:03:05Z",
+    "fechada_em": "2026-11-22T16:53:13Z",
+    "atualizada_em": "2026-11-22T16:53:13Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "GQM",
+      "GIT PAGES",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 37,
+    "titulo": "Saneamento das Métricas de Recursos, Fórmulas de Esforço e Telemetria no PSM-CID",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-12T15:06:19Z",
+    "fechada_em": "2026-11-22T16:51:09Z",
+    "atualizada_em": "2026-11-22T16:51:09Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "PSM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "0.5"
+  },
+  {
+    "numero": 38,
+    "titulo": "Harmonização da Contribuição da Equipe, Uso de LLMs e Templates de Governança",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-12T15:15:18Z",
+    "fechada_em": "2026-11-22T17:09:10Z",
+    "atualizada_em": "2026-11-22T17:09:10Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "documentation",
+      "PSM",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 39,
+    "titulo": "Reestruturação do README, Integração do Artigo ao MkDocs e Higienização do Repositório",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-12T15:18:56Z",
+    "fechada_em": "2026-11-22T17:15:57Z",
+    "atualizada_em": "2026-11-22T17:15:57Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "retrabalho"
+    ],
+    "milestone": "Correção Entrega 1",
+    "milestone_prazo": "2026-11-16T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 40,
+    "titulo": "Ajustar o README",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-12T23:23:52Z",
+    "fechada_em": "2026-11-14T04:05:53Z",
+    "atualizada_em": "2026-11-14T04:05:53Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "documentation"
+    ],
+    "milestone": "Sem Milestone",
+    "milestone_prazo": null,
+    "horas_estimadas": "0.5",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 44,
+    "titulo": "Definição, Documentação e Justificativa do Método de Avaliação (Fase 3)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T16:58:54Z",
+    "fechada_em": "2026-11-15T20:49:19Z",
+    "atualizada_em": "2026-11-16T00:13:00Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "4",
+    "horas_reais": "4"
+  },
+  {
+    "numero": 45,
+    "titulo": "Definição dos Parâmetros e do Plano de Amostragem a Fixar antes da Coleta",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T16:59:42Z",
+    "fechada_em": "2026-11-16T03:36:29Z",
+    "atualizada_em": "2026-11-16T03:36:30Z",
+    "responsaveis": [
+      "rodrigogontijoo"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "4",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 46,
+    "titulo": "Instruções Detalhadas de Execução: Roteiros e Formulários de Coleta (Fase 3)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T17:00:21Z",
+    "fechada_em": "2026-11-16T11:03:01Z",
+    "atualizada_em": "2026-11-18T04:03:37Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "GIT PAGES"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "6",
+    "horas_reais": "2"
+  },
+  {
+    "numero": 47,
+    "titulo": "Especificação dos Recursos: Ferramentas, Ambientes e Dados (Fase 3)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T17:01:51Z",
+    "fechada_em": "2026-11-16T03:54:49Z",
+    "atualizada_em": "2026-11-16T03:54:49Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "GIT PAGES"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 48,
+    "titulo": "Estruturação da Fase 3 na GitPage e Rastreabilidade com a Fase 2",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T17:02:21Z",
+    "fechada_em": "2026-11-16T02:59:01Z",
+    "atualizada_em": "2026-11-16T02:59:01Z",
+    "responsaveis": [
+      "JoaoGuilherme14"
+    ],
+    "labels": [
+      "documentation",
+      "PSM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 49,
+    "titulo": "Cálculo das Métricas e Comparação com os Critérios de Julgamento (Fase 4)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T17:05:06Z",
+    "fechada_em": "2026-11-22T16:52:33Z",
+    "atualizada_em": "2026-11-22T16:52:33Z",
+    "responsaveis": [
+      "CristianoMoraiss",
+      "JoaoGuilherme14",
+      "jonas3688"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "5",
+    "horas_reais": "2"
+  },
+  {
+    "numero": 50,
+    "titulo": "Julgamento dos Resultados e Parecer sobre a Qualidade do DF no Ponto (Fase 4)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T17:05:54Z",
+    "fechada_em": "2026-11-22T17:29:00Z",
+    "atualizada_em": "2026-11-22T17:29:00Z",
+    "responsaveis": [
+      "CristianoMoraiss",
+      "jonas3688"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "5",
+    "horas_reais": "3"
+  },
+  {
+    "numero": 51,
+    "titulo": "Publicação da Fase 4 na GitPage",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T17:07:07Z",
+    "fechada_em": "2026-11-20T03:37:08Z",
+    "atualizada_em": "2026-11-20T03:37:08Z",
+    "responsaveis": [],
+    "labels": [
+      "documentation",
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "1",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 52,
+    "titulo": "Atualização do Artigo LaTeX com as Fases 3 e 4",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T17:08:08Z",
+    "fechada_em": "2026-11-24T18:11:49Z",
+    "atualizada_em": "2026-11-24T18:11:49Z",
+    "responsaveis": [
+      "rodrigogontijoo",
+      "JoaoGuilherme14"
+    ],
+    "labels": [
+      "documentation",
+      "ARTIGO"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "6",
+    "horas_reais": "7"
+  },
+  {
+    "numero": 53,
+    "titulo": "Atualização da Gestão do Projeto (PSM) para a Entrega 2",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T17:08:47Z",
+    "fechada_em": "2026-11-16T03:54:18Z",
+    "atualizada_em": "2026-11-16T03:54:18Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "documentation",
+      "PSM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "2.8"
+  },
+  {
+    "numero": 54,
+    "titulo": "Revisão Final, Protótipo e Release da Entrega 2",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-15T17:09:52Z",
+    "fechada_em": "2026-11-25T02:10:27Z",
+    "atualizada_em": "2026-11-25T02:10:27Z",
+    "responsaveis": [
+      "rodrigogontijoo",
+      "PedroRSR",
+      "CristianoMoraiss",
+      "jonas3688"
+    ],
+    "labels": [
+      "documentation",
+      "PSM",
+      "GIT PAGES"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "3"
+  },
+  {
+    "numero": 59,
+    "titulo": "Cronograma das Ações de Avaliação (Fase 3)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-16T01:08:16Z",
+    "fechada_em": "2026-11-16T04:28:45Z",
+    "atualizada_em": "2026-11-16T04:28:45Z",
+    "responsaveis": [
+      "CristianoMoraiss"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "GIT PAGES"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "1.5"
+  },
+  {
+    "numero": 66,
+    "titulo": "Reestruturação da página Procedimentos de Execução (Fase 3)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-17T00:00:08Z",
+    "fechada_em": "2026-11-17T02:13:39Z",
+    "atualizada_em": "2026-11-17T02:13:39Z",
+    "responsaveis": [
+      "Bessazs",
+      "PedroRSR"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "GIT PAGES",
+      "ALTA PRIORIDADE",
+      "retrabalho"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "2.5"
+  },
+  {
+    "numero": 68,
+    "titulo": "C8 — Coleta M6.2: completude do catálogo",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-17T22:31:05Z",
+    "fechada_em": "2026-11-18T00:33:05Z",
+    "atualizada_em": "2026-11-18T15:16:34Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "2.5"
+  },
+  {
+    "numero": 72,
+    "titulo": "P1 — Preparar aparelhos físicos e adb",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:19:04Z",
+    "fechada_em": "2026-11-19T21:15:05Z",
+    "atualizada_em": "2026-11-19T21:15:05Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "FASE 3",
+      "ambiente"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 73,
+    "titulo": "P2 — Preparar emuladores para M1.2",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:19:59Z",
+    "fechada_em": "2026-11-22T00:32:09Z",
+    "atualizada_em": "2026-11-22T00:32:09Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "FASE 3",
+      "ambiente"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "5"
+  },
+  {
+    "numero": 74,
+    "titulo": "P3 — Fixar catálogos e amostra oficial da Semob-DF",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:21:46Z",
+    "fechada_em": "2026-11-19T23:48:47Z",
+    "atualizada_em": "2026-11-19T23:48:58Z",
+    "responsaveis": [
+      "JoaoGuilherme14"
+    ],
+    "labels": [
+      "documentation",
+      "GQM",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 3"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "2"
+  },
+  {
+    "numero": 75,
+    "titulo": "P4 — Executar o teste-piloto dos roteiros",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:23:12Z",
+    "fechada_em": "2026-11-22T00:34:05Z",
+    "atualizada_em": "2026-11-22T00:34:05Z",
+    "responsaveis": [
+      "Bessazs",
+      "PedroRSR"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "REVISÃO",
+      "FASE 3"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "1.5"
+  },
+  {
+    "numero": 76,
+    "titulo": "C1 — Coleta M1.1: adaptabilidade de telas",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:26:22Z",
+    "fechada_em": "2026-11-19T21:15:49Z",
+    "atualizada_em": "2026-11-19T21:15:49Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "1.5"
+  },
+  {
+    "numero": 77,
+    "titulo": "C2 — Coleta M1.2: adaptabilidade de versões do Android",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:31:32Z",
+    "fechada_em": "2026-11-22T00:32:58Z",
+    "atualizada_em": "2026-11-22T00:32:58Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 78,
+    "titulo": "C3 — Coleta M2.1 e M2.2: instalação e resíduos",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:33:29Z",
+    "fechada_em": "2026-11-19T21:16:04Z",
+    "atualizada_em": "2026-11-19T21:16:04Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "1.5"
+  },
+  {
+    "numero": 79,
+    "titulo": "C4 — Coleta M3.1 e M3.2: sessões de uso contínuo",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:34:44Z",
+    "fechada_em": "2026-11-20T21:23:48Z",
+    "atualizada_em": "2026-11-20T21:23:48Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "2"
+  },
+  {
+    "numero": 80,
+    "titulo": "C5 — Coleta M4.1: falha de rede",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:35:53Z",
+    "fechada_em": "2026-11-19T15:09:08Z",
+    "atualizada_em": "2026-11-19T21:29:01Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 81,
+    "titulo": "C6 — Coleta M4.2: perda de localização",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T14:48:00Z",
+    "fechada_em": "2026-11-19T21:41:27Z",
+    "atualizada_em": "2026-11-19T21:41:27Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "0"
+  },
+  {
+    "numero": 82,
+    "titulo": "C7 — Coleta M6.1: tarefas essenciais",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T15:07:21Z",
+    "fechada_em": "2026-11-19T21:16:14Z",
+    "atualizada_em": "2026-11-19T21:16:14Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1"
+  },
+  {
+    "numero": 83,
+    "titulo": "C9 — Campo: medição das paradas (M5.2)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T15:09:18Z",
+    "fechada_em": "2026-11-20T20:09:14Z",
+    "atualizada_em": "2026-11-20T20:09:14Z",
+    "responsaveis": [
+      "PedroRSR"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "2",
+    "horas_reais": "1.5"
+  },
+  {
+    "numero": 84,
+    "titulo": "C10 — Campo: previsões e veículos (M5.1 e M5.2)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T15:09:51Z",
+    "fechada_em": "2026-11-22T00:33:35Z",
+    "atualizada_em": "2026-11-22T00:33:35Z",
+    "responsaveis": [
+      "Bessazs"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "4",
+    "horas_reais": "5.5"
+  },
+  {
+    "numero": 85,
+    "titulo": "C11 — Consolidar evidências e auditar a coleta",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-18T15:11:31Z",
+    "fechada_em": "2026-11-22T16:50:06Z",
+    "atualizada_em": "2026-11-22T16:50:06Z",
+    "responsaveis": [
+      "jonas3688"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "4",
+    "horas_reais": "2"
+  },
+  {
+    "numero": 104,
+    "titulo": "Corrigir anomalias dos registros de coleta",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-22T16:15:15Z",
+    "fechada_em": "2026-11-24T00:24:22Z",
+    "atualizada_em": "2026-11-24T00:24:22Z",
+    "responsaveis": [
+      "PedroRSR",
+      "CristianoMoraiss"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "COLETA DE DADOS",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "0.8"
+  },
+  {
+    "numero": 107,
+    "titulo": "Criar protótipo de alta fidelidade para as telas afetadas por fonte ampliada (REC-03)",
+    "estado": "CLOSED",
+    "criada_em": "2026-11-23T14:31:11Z",
+    "fechada_em": "2026-11-24T00:17:40Z",
+    "atualizada_em": "2026-11-24T00:17:40Z",
+    "responsaveis": [
+      "PedroRSR",
+      "CristianoMoraiss"
+    ],
+    "labels": [
+      "documentation",
+      "GIT PAGES",
+      "ALTA PRIORIDADE",
+      "FASE 4"
+    ],
+    "milestone": "Entrega 2",
+    "milestone_prazo": "2026-11-25T00:00:00Z",
+    "horas_estimadas": "3",
+    "horas_reais": "2"
+  }
+]

@@ -94,13 +94,13 @@ Seguindo o fluxo de trabalho reestruturado, o acompanhamento da Milestone de Cor
 
 ### 7.1. Apuração de Esforço por Issue
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Corre%C3%A7%C3%A3o%20Entrega%201&theme=light&panelId=panel-11" width="1000" height="630" frameborder="0"></iframe>
+--8<-- "docs/gestao/metricas/correcao-entrega-1/esforco_issue.md"
 
 ### 7.2. Consolidação dos Dados da Milestone
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Corre%C3%A7%C3%A3o%20Entrega%201&theme=light&panelId=panel-6" width="450" height="300" frameborder="0"></iframe>
+![Esforço estimado vs realizado — Correção Entrega 1](metricas/correcao-entrega-1/estimado_vs_real.png)
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Corre%C3%A7%C3%A3o%20Entrega%201&theme=light&panelId=panel-5" width="450" height="300" frameborder="0"></iframe>
+![Horas trabalhadas por membro — Correção Entrega 1](metricas/correcao-entrega-1/horas_membro.png)
 
 - **Esforço Estimado do Escopo Concluído (20 issues com `He` e `Hr` declarados, de 21 fechadas):** 41,00h *(total estimado das 21 issues: 43,00h)*
 - **Esforço Realizado Acumulado:** 36,50h
@@ -116,20 +116,20 @@ Seguindo o fluxo de trabalho reestruturado, o acompanhamento da Milestone Entreg
 
 ### 8.1. Apuração de Esforço por Issue
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Entrega%202&theme=light&panelId=panel-11" width="1000" height="630" frameborder="0"></iframe>
+--8<-- "docs/gestao/metricas/entrega-2/esforco_issue.md"
 
 ### 8.2. Consolidação dos Dados da Milestone
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Entrega%202&theme=light&panelId=panel-6" width="450" height="300" frameborder="0"></iframe>
+![Esforço estimado vs realizado — Entrega 2](metricas/entrega-2/estimado_vs_real.png)
 
-<iframe src="https://grafana.cryptoskate.org/d-solo/advlzzz/psm?orgId=1&from=1794054790773&to=now&timezone=browser&var-sprint=Entrega%202&theme=light&panelId=panel-5" width="450" height="300" frameborder="0"></iframe>
+![Horas trabalhadas por membro — Entrega 2](metricas/entrega-2/horas_membro.png)
 
 - **Esforço Estimado do Escopo Concluído (24 issues com `He` e `Hr` declarados, de 29 fechadas):** 79,00h *(total estimado das 29 issues fechadas: 91,00h)*
 - **Esforço Realizado Acumulado:** 56,60h
 - **Variação Global do Esforço:** -28,35%
 - **Custo Financeiro Equivalente Acumulado:** R$ 2.830,00
 
-*Nota metodológica (posição de 24/11/2026): das 30 issues da Milestone Entrega 2, 29 estão concluídas e 1 segue aberta (#54 — Revisão Final e Release). Cinco issues encerradas (#45, #47, #51, #72 e #81) não tiveram `Horas Reais` declaradas e foram excluídas do cálculo de `Ve` para evitar distorção, sendo o painel do Grafana acima atualizado em tempo real.*
+*Nota metodológica (posição de 24/11/2026): das 30 issues da Milestone Entrega 2, 29 estão concluídas e 1 segue aberta (#54 — Revisão Final e Release). Cinco issues encerradas (#45, #47, #51, #72 e #81) não tiveram `Horas Reais` declaradas e foram excluídas do cálculo de `Ve` para evitar distorção, sendo a tabela acima regenerada automaticamente a partir das Issues do GitHub.*
 
 
 ## 9. Avaliação dos Critérios de Decisão
@@ -158,6 +158,9 @@ Os percentuais abaixo são **estimativas**, obtidas pela combinação ponderada 
 | Vitor Pereira Bessa | 29,3 | 21,6 | 8,2 | 21,5 | **18,2** |
 | **Total** | **135,9** | **100,0** | **100,0** | **100,0** | **100,0** |
 
+!!! info "Fonte dos dados"
+    Os gráficos e tabelas desta página são gerados automaticamente pelo script [`scripts/gestao/gerar_metricas_gestao.py`](https://github.com/FCTE-Qualidade-de-Software-1/2026-2_T02_CAROL_SHAW/blob/main/scripts/gestao/gerar_metricas_gestao.py), que consulta as Issues do repositório pela API do GitHub e aplica as mesmas regras de cálculo descritas acima. O workflow [Métricas de Gestão](https://github.com/FCTE-Qualidade-de-Software-1/2026-2_T02_CAROL_SHAW/actions/workflows/metricas-gestao.yml) atualiza os arquivos a cada alteração nas Issues e diariamente. Os dados brutos usados ficam versionados em [`docs/gestao/metricas/dados/issues.json`](https://github.com/FCTE-Qualidade-de-Software-1/2026-2_T02_CAROL_SHAW/blob/main/docs/gestao/metricas/dados/issues.json).
+
 ## Histórico de Versões
 
 | ID | Descrição | Autor | Data | Revisor | Data |
@@ -168,3 +171,4 @@ Os percentuais abaixo são **estimativas**, obtidas pela combinação ponderada 
 | 04 | Saneamento dos dados consolidados da Correção da Entrega 1 (#37) | [João Guilherme Capozzi](https://github.com/jonas3688) | 22/11/2026 | [Pedro Ramos](https://github.com/PedroRSR) | 24/11/2026 |
 | 05 | Apuração final de esforço e custos das milestones Correção E1 e Entrega 2 (#54) | [João Guilherme Capozzi](https://github.com/jonas3688) | 24/11/2026 | [Pedro Ramos](https://github.com/PedroRSR) | 24/11/2026 |
 | 06 | Substituição da tabela de contribuição por histórico de versões e adição de contribuição individual da equipe | [Pedro Ramos](https://github.com/PedroRSR) | 24/11/2026 | [Vitor Bessa](https://github.com/bessazs) | 24/11/2026 |
+| 07 | Substituição dos painéis do Grafana por gráficos e tabelas gerados a partir da API do GitHub | [Vitor Bessa](https://github.com/bessazs) | 03/12/2026 | - | - |

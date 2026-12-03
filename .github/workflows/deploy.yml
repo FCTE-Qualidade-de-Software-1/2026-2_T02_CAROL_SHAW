@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main # Executa a ação sempre que houver um push na main
+  workflow_dispatch: # Permite o disparo manual e pelo workflow "Métricas de Gestão"
 
 permissions:
   contents: write

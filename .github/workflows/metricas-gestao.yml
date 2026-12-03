@@ -1,0 +1,67 @@
+name: Métricas de Gestão
+
+# Regenera os gráficos e tabelas de gestão (PSM-CID) a partir das Issues do
+# GitHub e commita o resultado em docs/gestao/metricas/. Substitui o antigo
+# dashboard do Grafana. Usa apenas o GITHUB_TOKEN do próprio Actions.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * *" # todo dia às 06:00 (Brasília)
+  issues:
+    types: [opened, edited, closed, reopened, assigned, unassigned, milestoned, demilestoned, deleted, transferred]
+
+permissions:
+  contents: write
+  issues: read
+  actions: write
+
+concurrency:
+  group: metricas-gestao
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install -r scripts/gestao/requirements.txt
+
+      - name: Gerar métricas a partir das Issues
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/gestao/gerar_metricas_gestao.py
+
+      - name: Commitar resultados (se houver mudança)
+        id: commit
+        run: |
+          git add docs/gestao/metricas
+          if git diff --cached --quiet; then
+            echo "Sem alterações nas métricas."
+            echo "mudou=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(gestao): atualiza métricas geradas a partir das issues"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            echo "mudou=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Pushes feitos com o GITHUB_TOKEN não disparam outros workflows,
+      # então o deploy do MkDocs é acionado explicitamente.
+      - name: Publicar o site
+        if: steps.commit.outputs.mudou == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref main
